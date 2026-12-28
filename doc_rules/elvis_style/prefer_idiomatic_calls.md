@@ -62,7 +62,7 @@ such as `fun(X) -> abs(X) end` belong to
   (default: `5`); `0` disables mapping suggestions.
 - `ignore` — modules or enclosing functions to exclude (default: `[]`).
 
-Use [No Call](no_call.md) for custom function restrictions.
+If you would like to restrict the usage of other functons, beyond the ones listed above, consider using [No Call](no_call.md) for that purpose.
 
 ## Example configuration
 
