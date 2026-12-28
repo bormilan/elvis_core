@@ -2,10 +2,8 @@
 
 Prefer Erlang syntax for simple map, list, and string operations. This rule is opt-in.
 
-Arguments must be variables or literal terms, except for the inline callback in `lists:map/2`.
-Compound literals may contain other literals; nested variables, calls, and computed expressions
-are excluded. Calls are checked throughout the syntax tree; dynamic calls and function references
-are left unchanged.
+This rule only applies when the arguments in the function calls are either variables or literal terms, except for the inline callback in `lists:map/2`.
+Compound literals may contain other literals but not nested variables, calls, or computed expressions. Calls must be explicit, i.e. dynamic calls and function references are left unchecked.
 
 | Call | Additional condition | Suggested alternative |
 |------|----------------------|-----------------------|
