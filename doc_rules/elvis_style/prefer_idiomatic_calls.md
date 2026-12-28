@@ -59,7 +59,7 @@ such as `fun(X) -> abs(X) end` belong to
 ## Options
 
 - `max_map_body_size :: non_neg_integer()` — maximum `lists:map/2` callback body size
-  (default: `5`); `0` disables mapping suggestions.
+  (default: `5`); `0` disables list mapping suggestions.
 - `ignore` — modules or enclosing functions to exclude (default: `[]`).
 
 If you would like to restrict the usage of other functons, beyond the ones listed above, consider using [No Call](no_call.md) for that purpose.
